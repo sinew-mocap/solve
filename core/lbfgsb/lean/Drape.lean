@@ -12,6 +12,7 @@ import Drape.SlangCodegen.LbCompact
 import Drape.SlangCodegen.LbApplyM
 import Drape.SlangCodegen.LbCauchy
 import Drape.SlangCodegen.LbSubspace
+import Drape.ShoeFit
 
 /-!
 # `Drape` — the drape stage's Lean-emitted kernels

@@ -18,3 +18,4 @@ assets/*.bin
 imgui.ini
 .vscode/
 .cache/
+core/lbfgsb/tests/shoe_fit/build/
